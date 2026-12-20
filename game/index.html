@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Courier — dawn mail flight over the Ember Archipelago</title>
+<meta name="description" content="An original offline flight game: take off from a dawn island airfield, thread 10 golden rings past pine islands, a volcano and a lighthouse, then land gently at home. Keyboard and mouse, chase or cockpit view, lit instruments.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #2b4a8f; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback {
+    position: fixed; inset: auto 12px 12px 12px; color: #eaf4ff;
+    font: 600 14px system-ui, sans-serif; text-align: center;
+    text-shadow: 0 1px 4px rgba(0,0,0,.6); pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberwing Courier flight game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
